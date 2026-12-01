@@ -1,6 +1,4 @@
-## Hi my name's Kagiura! (but i usually prefer Kagi or Kags.)
-## I don't bite or anything so please feel free to int!
-I'm mostly around the Market place as Douma, Yoriichi or Geto. (Main)
+<img width="498" height="420" alt="anubis" src="https://github.com/user-attachments/assets/5c12f9a8-e857-487e-b1d4-241817864211" />
 
 <!--
 **kagiimee/kagiimee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
