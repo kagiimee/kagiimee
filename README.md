@@ -5,5 +5,4 @@
 
 
 
-
 <img width="498" height="200" alt="black-white-banner-header-aesthetic" src="https://github.com/user-attachments/assets/05cc2c85-1229-4770-a056-c206eded87f1" />
