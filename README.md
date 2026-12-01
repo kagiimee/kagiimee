@@ -1,1 +1,2 @@
 <img width="458" height="152" alt="glitter-graphic-divider-black-grey" src="https://github.com/user-attachments/assets/a45eebb1-23b0-41e8-a3b3-8c1c8893a746" />
+<div class="tenor-gif-embed" data-postid="5306811856939141809" data-share-method="host" data-aspect-ratio="2.49" data-width="100%"><a href="https://tenor.com/view/black-white-banner-header-aesthetic-gif-5306811856939141809">Black White GIF</a>from <a href="https://tenor.com/search/black-gifs">Black GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
