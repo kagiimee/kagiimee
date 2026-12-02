@@ -4,7 +4,7 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⌞ 𝗪𝗲𝗹𝗰𝗼𝗺𝗲 𝘁𝗼 𝗞𝗮𝗴𝗶'𝘀 𝗿𝗲𝗮𝗱𝗺𝗲 ── .✦ ⌝
 
-<img width="800" height="400" alt="ezgif com-optimize" src="https://github.com/user-attachments/assets/0369c2ff-cf7a-4227-a3a3-1a62f31d6762" />
+ㅤㅤㅤㅤㅤ<img width="800" height="400" alt="ezgif com-optimize" src="https://github.com/user-attachments/assets/0369c2ff-cf7a-4227-a3a3-1a62f31d6762" />
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𓋹 : 𝗠𝗼𝘀𝘁𝗹𝘆 𝗮𝘁 𝗧𝗙𝗖 𝗮𝗿𝗲𝗮 𝗮𝘀 𝗽𝗶𝗲𝗿𝗿𝗼𝘁/𝗵𝗮𝗿𝗹𝗲𝗾𝘂𝗶𝗻/𝗠𝗖  
 
